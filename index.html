@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cresko Barbershop — Official Links</title>
   <meta name="description" content="Booking potong rambut via WhatsApp, daftar membership online, download pricelist PDF, lokasi Google Maps, dan media sosial resmi Cresko Barbershop." />
+  <link rel="icon" type="image/png" href="./pavicon.ico">
+  <link rel="apple-touch-icon" href="./pavicon.ico">
 
   <!-- Google Fonts: Oswald (untuk judul brand) & Plus Jakarta Sans (untuk teks UI modern) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -52,7 +54,7 @@
   </div>
 
   <!-- Container Utama Mobile-First (Max Width 440px) -->
-  <main class="relative z-10 mx-auto w-full max-w-[440px] px-5 pt-10 pb-12 flex flex-col items-center">
+  <main class="relative z-10 mx-auto w-full max-w-[440px] px-5 pt-3 pb-12 flex flex-col items-center">
 
     <!-- =================================================================
          1. LOGO & HEADER SECTION
@@ -67,32 +69,16 @@
       -->
       <div class="mb-2.5 flex flex-col items-center">
         <!-- Logo SVG Custom Cresko Barbershop (Huruf C Tebal + Gunting Barber) -->
-        <svg viewBox="0 0 220 155" class="w-36 h-auto drop-shadow-[0_4px_24px_rgba(255,255,255,0.08)]" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Cresko Barbershop">
-          <!-- Huruf C Tebal -->
-          <path d="M148 39.5C138.2 30.8 125.2 25.5 111 25.5C80.1 25.5 55 50.6 55 81.5C55 112.4 80.1 137.5 111 137.5C125.6 137.5 138.9 131.9 148.8 122.7L136.8 110.2C130 116.6 121 120.5 111 120.5C89.5 120.5 72 103 72 81.5C72 60 89.5 42.5 111 42.5C120.7 42.5 129.5 46.1 136.2 52.1L148 39.5Z" fill="#FFFFFF"/>
-          <!-- Gunting Barber di Tengah Huruf C -->
-          <g transform="translate(108, 82) rotate(-6)">
-            <path d="M-3 -54 C-8 -28, -5 -6, 0 6 L6 3 C2 -10, 0 -30, -3 -54 Z" fill="#FFFFFF"/>
-            <path d="M14 -42 C7 -20, 2 -4, -4 8 L-10 5 C-3 -8, 3 -24, 14 -42 Z" fill="#FFFFFF"/>
-            <path d="M-4 6 C-12 16, -24 20, -26 32 C-28 42, -19 48, -11 46 C-3 44, 0 35, -3 26 C-4 21, -2 15, 1 10 Z" fill="#FFFFFF"/>
-            <ellipse cx="-14" cy="34" rx="5.5" ry="7" transform="rotate(18 -14 34)" fill="#0B0D12"/>
-            <path d="M-24 41 C-27 46, -31 49, -35 50 C-29 51, -22 48, -18 45 Z" fill="#FFFFFF"/>
-            <path d="M4 6 C11 16, 21 21, 22 33 C23 43, 15 49, 7 47 C-1 45, -3 36, 0 27 C1 22, 0 15, -2 10 Z" fill="#FFFFFF"/>
-            <ellipse cx="11" cy="35" rx="5.5" ry="7" transform="rotate(-15 11 35)" fill="#0B0D12"/>
-            <path d="M20 43 C22 48, 25 51, 28 53 C23 52, 17 49, 14 46 Z" fill="#FFFFFF"/>
-            <circle cx="0" cy="4" r="2.6" fill="#0B0D12"/>
-          </g>
-        </svg>
-
+        <img src="logo.webp" alt="Cresko Barbershop" class="mb-[-4rem] select-none" />
         <!-- Teks Brand CRESKO BARBERSHOP -->
-        <h1 class="font-display text-[34px] font-bold tracking-[0.15em] text-white leading-none -mt-2">
+        <!-- <h1 class="font-display text-[34px] font-bold tracking-[0.15em] text-white leading-none -mt-2">
           CRESKO
         </h1>
         <div class="flex items-center justify-center gap-2.5 mt-1.5">
           <span class="h-[1px] w-7 bg-gradient-to-r from-transparent to-white/75 rounded-full"></span>
           <span class="text-[11px] font-bold tracking-[0.26em] text-white/90 uppercase">Barbershop</span>
           <span class="h-[1px] w-7 bg-gradient-to-l from-transparent to-white/75 rounded-full"></span>
-        </div>
+        </div> -->
       </div>
 
       <!-- Tagline Singkat -->
@@ -275,7 +261,7 @@
           <div class="text-left">
             <h3 class="text-sm font-semibold text-white">Lokasi Kami (Google Maps)</h3>
             <!-- Ganti teks alamat di bawah ini sesuai alamat toko Anda -->
-            <p class="text-xs text-slate-400 mt-0.5">Jl. Contoh Alamat No. 12, Jakarta Selatan</p>
+            <p class="text-xs text-slate-400 mt-0.5">Jl. Kayu Manis Barat No.111, Kec. Matraman, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13150</p>
           </div>
         </div>
         <svg class="w-4 h-4 text-slate-500 group-hover:text-sky-400 group-hover:translate-x-0.5 transition-all shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -339,6 +325,7 @@
         <a
           href="https://youtube.com/@creskobarbershop"
           target="_blank"
+          hidden
           rel="noopener noreferrer"
           class="group flex-1 min-w-0 flex flex-col items-center justify-center gap-1.5 py-3.5 px-1.5 rounded-2xl bg-[#131722] hover:bg-[#191F2E] border border-white/[0.08] hover:border-red-500/45 transition-all duration-200 active:scale-[0.97]"
         >
@@ -352,7 +339,7 @@
 
         <!-- [LINK FACEBOOK] Tambahkan atribut 'hidden' di tag <a> jika ingin menyembunyikan -->
         <a
-          href="https://facebook.com/creskobarbershop"
+          href="https://www.facebook.com/share/15186guEz8m/"
           target="_blank"
           rel="noopener noreferrer"
           class="group flex-1 min-w-0 flex flex-col items-center justify-center gap-1.5 py-3.5 px-1.5 rounded-2xl bg-[#131722] hover:bg-[#191F2E] border border-white/[0.08] hover:border-blue-500/45 transition-all duration-200 active:scale-[0.97]"
